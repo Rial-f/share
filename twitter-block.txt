@@ -1,2 +1,1 @@
-twitter.com##div.css-175oi2r[data-testid="placementTracking"] > article.css-175oi2r[data-testid="tweet"]
-x.com##div.css-175oi2r[data-testid="placementTracking"] > article.css-175oi2r[data-testid="tweet"]
+x.com##li[data-index]:has(a[href*="twclid="])
