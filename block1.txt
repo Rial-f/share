@@ -1,0 +1,1 @@
+x.com##article:has(span:has-text(/^Ad from $/))
